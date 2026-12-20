@@ -21,7 +21,9 @@ class CateringCompanyProfileTest extends TestCase
             ->assertSee('/daftar')->assertSee('/masuk');
 
         foreach (['/masuk', '/daftar'] as $path) {
-            $this->get($path)->assertOk()->assertSeeText('Kenali Kantin Bu Ida');
+            $this->get($path)->assertOk()
+                ->assertSeeText('Profil PT Idha Boga Pangan Mandiri')
+                ->assertDontSeeText('Kantin Bu Ida');
         }
     }
 
@@ -30,7 +32,8 @@ class CateringCompanyProfileTest extends TestCase
         $this->get('/')->assertOk()
             ->assertSee('catering/company-meal-box.webp')
             ->assertSee('catering/company-meal-batch.webp')
-            ->assertSeeText('Dokumentasi sajian Kantin Bu Ida')
+            ->assertSeeText('Dokumentasi sajian PT Idha Boga Pangan Mandiri')
+            ->assertDontSeeText('Kantin Bu Ida')
             ->assertSeeText('Isi paket dapat berbeda.');
 
         foreach (['company-meal-box.webp', 'company-meal-batch.webp'] as $photo) {
@@ -42,7 +45,7 @@ class CateringCompanyProfileTest extends TestCase
     {
         $this->get('/')->assertOk()
             ->assertSeeText('Lokasi operasional')
-            ->assertSeeText('Tampak depan Kantin Bu Ida')
+            ->assertSeeText('Tampak depan PT Idha Boga Pangan Mandiri')
             ->assertSeeText('Area dapur katering')
             ->assertSee('catering/company-front.webp')
             ->assertSee('catering/company-kitchen.webp');
@@ -57,6 +60,8 @@ class CateringCompanyProfileTest extends TestCase
         $mandor = User::factory()->create(['name' => 'Nama Privat Uji', 'catering_role' => 'mandor']);
         $this->actingAs($mandor)->get('/')->assertOk()->assertSeeText('Buka panel')
             ->assertSee('/panel')->assertDontSeeText($mandor->name)->assertDontSee($mandor->email);
-        $this->get('/panel')->assertOk()->assertSeeText('Kenali Kantin Bu Ida');
+        $this->get('/panel')->assertOk()
+            ->assertSeeText('Profil PT Idha Boga Pangan Mandiri')
+            ->assertDontSeeText('Kantin Bu Ida');
     }
 }

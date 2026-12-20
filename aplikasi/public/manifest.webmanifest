@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Katering Kantin Bu Ida",
-  "short_name": "Kantin Bu Ida",
-  "description": "Panel pesanan, rekap Dapur, dan pengantaran Kantin Bu Ida.",
+  "name": "PT Idha Boga Pangan Mandiri",
+  "short_name": "PT Idha Boga",
+  "description": "Panel pesanan, rekap Dapur, dan pengantaran PT Idha Boga Pangan Mandiri.",
   "lang": "id",
   "start_url": "./masuk",
   "scope": "./",

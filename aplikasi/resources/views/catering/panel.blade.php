@@ -10,7 +10,7 @@
             <h1>{{ $isAdmin ? 'Pemantauan pesanan' : 'Pesanan saya' }}</h1>
             <p>Masuk sebagai <strong>{{ $account->name }}</strong> ({{ ucfirst($account->catering_role) }}).</p>
             @unless ($isAdmin)
-                <p><a href="#order-history">Lihat riwayat semua pesanan</a> · <a href="{{ route('catering.profile') }}">Kenali Kantin Bu Ida</a></p>
+                <p><a href="#order-history">Lihat riwayat semua pesanan</a> · <a href="{{ route('catering.profile') }}">Profil PT Idha Boga Pangan Mandiri</a></p>
             @endunless
         </div>
         <form method="post" action="{{ route('logout') }}">

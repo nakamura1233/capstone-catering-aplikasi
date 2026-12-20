@@ -11,5 +11,5 @@
         @include('catering.account-fields', ['emailRequired' => false])
         <button type="submit">Daftar sebagai Mandor</button>
     </form>
-    <p><a href="{{ route('login') }}">Kembali ke halaman masuk</a> · <a href="{{ route('catering.profile') }}">Kenali Kantin Bu Ida</a></p>
+    <p><a href="{{ route('login') }}">Kembali ke halaman masuk</a> · <a href="{{ route('catering.profile') }}">Profil PT Idha Boga Pangan Mandiri</a></p>
 @endsection

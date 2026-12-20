@@ -23,7 +23,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--rust); outline
 .site-header, .site-footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .45rem 1.25rem; }
 .site-header { padding-block: .8rem; border-bottom: 1px solid var(--line); }
 .wordmark { display: inline-flex; align-items: center; gap: .55rem; min-height: 2.75rem; color: var(--ink); text-decoration: none; font-weight: 800; }
-.wordmark span { width: .8rem; height: .8rem; border: 1px solid #88601e; border-radius: 50%; background: #efc765; }
+.wordmark span { flex: none; width: .8rem; height: .8rem; border: 1px solid #88601e; border-radius: 50%; background: #efc765; }
 .site-header nav { display: flex; align-items: center; flex-wrap: wrap; gap: .15rem 1rem; }
 .site-header nav a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 650; }
 .outline-button { padding: .35rem .85rem; border: 1px solid var(--forest); border-radius: .35rem; text-decoration: none; }

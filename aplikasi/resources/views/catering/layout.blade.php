@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>@yield('title') · Kantin Bu Ida</title>
+    <title>@yield('title') · PT Idha Boga Pangan Mandiri</title>
     <meta name="theme-color" content="#fff9ec">
     <link rel="manifest" href="{{ asset('manifest.webmanifest') }}">
     <link rel="icon" type="image/png" href="{{ asset('pwa/icon-192.png') }}">
@@ -262,7 +262,7 @@
 <a class="skip-link" href="#konten">Lewati ke isi utama</a>
 <main id="konten" tabindex="-1" class="@yield('main-class')">
     <section>
-        <p class="brand">Kantin Bu Ida</p>
+        <p class="brand">PT Idha Boga Pangan Mandiri</p>
         @yield('content')
     </section>
 </main>

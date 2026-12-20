@@ -19,5 +19,5 @@
         <button type="submit">Masuk</button>
     </form>
     <p>Belum punya akun Mandor? <a href="{{ route('catering.register') }}">Daftar sebagai Mandor</a>.</p>
-    <p><a href="{{ route('catering.profile') }}">Kenali Kantin Bu Ida</a></p>
+    <p><a href="{{ route('catering.profile') }}">Profil PT Idha Boga Pangan Mandiri</a></p>
 @endsection

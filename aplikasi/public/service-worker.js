@@ -4,7 +4,7 @@ const OFFLINE_PAGE = `<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#fff9ec">
-<title>Tidak ada koneksi · Kantin Bu Ida</title>
+<title>Tidak ada koneksi · PT Idha Boga Pangan Mandiri</title>
 <style>
 :root{color-scheme:light;font:1rem/1.55 system-ui,sans-serif;background:#fff9ec;color:#242215}
 body{margin:0} main{max-width:30rem;margin:10vh auto;padding:1.25rem}
@@ -13,7 +13,7 @@ h1{font-size:1.6rem;line-height:1.2} a{color:#614a09;font-weight:700} a:focus-vi
 </style>
 </head>
 <body><main><section aria-labelledby="offline-title">
-<p>Kantin Bu Ida</p>
+<p>PT Idha Boga Pangan Mandiri</p>
 <h1 id="offline-title">Tidak ada koneksi</h1>
 <p>Pesanan, rekap, dan pengantaran hanya tersedia saat terhubung. Aplikasi tidak menyimpan atau menjadwalkan transaksi offline.</p>
 <p>Setelah kembali terhubung, periksa status transaksi sebelum mengirim ulang.</p>

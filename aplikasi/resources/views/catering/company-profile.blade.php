@@ -3,16 +3,16 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Kenali Kantin Bu Ida, layanan katering harian PT Idha Boga Pangan Mandiri untuk tim proyek di Sungai Baung.">
+    <meta name="description" content="Kenali PT Idha Boga Pangan Mandiri, layanan katering harian untuk tim proyek di Sungai Baung.">
     <meta name="theme-color" content="#fbf4e4">
     <link rel="icon" type="image/png" href="{{ asset('pwa/icon-192.png') }}">
     <link rel="stylesheet" href="{{ asset('catering/company-profile.css') }}">
-    <title>Kantin Bu Ida · PT Idha Boga Pangan Mandiri</title>
+    <title>PT Idha Boga Pangan Mandiri · Layanan Katering Harian</title>
 </head>
 <body>
 <a class="skip-link" href="#isi">Lewati ke isi</a>
 <header class="site-header frame">
-    <a class="wordmark" href="{{ route('catering.profile') }}"><span aria-hidden="true"></span>Kantin Bu Ida</a>
+    <a class="wordmark" href="{{ route('catering.profile') }}"><span aria-hidden="true"></span>PT Idha Boga Pangan Mandiri</a>
     <nav aria-label="Navigasi profil">
         <a href="#tentang">Tentang</a>
         <a href="#cara-pesan">Cara pesan</a>
@@ -29,7 +29,7 @@
         <div class="hero-copy">
             <p class="eyebrow">PT IDHA BOGA PANGAN MANDIRI</p>
             <h1 id="hero-title">Katering harian<br class="hero-break"> untuk tim proyek.</h1>
-            <p class="hero-lead">Kantin Bu Ida membantu Mandor mengatur kebutuhan makan pekerja di Sungai Baung. Pilih paket dan jumlah porsi untuk sesi Siang atau Sore.</p>
+            <p class="hero-lead">PT Idha Boga Pangan Mandiri membantu Mandor mengatur kebutuhan makan pekerja di Sungai Baung. Pilih paket dan jumlah porsi untuk sesi Siang atau Sore.</p>
             <div class="hero-actions">
                 @guest('web')
                     <a class="primary-button" href="{{ route('catering.register') }}">Daftar sebagai Mandor <span aria-hidden="true">→</span></a>
@@ -44,17 +44,17 @@
                 <img src="{{ asset('catering/company-meal-box.webp') }}" alt="Tampak dekat sajian nasi kotak dengan nasi, lauk, dan sayur" width="492" height="740" fetchpriority="high">
                 <img src="{{ asset('catering/company-meal-batch.webp') }}" alt="Deretan nasi kotak yang sedang disiapkan" width="492" height="740" decoding="async">
             </div>
-            <figcaption>Dokumentasi sajian Kantin Bu Ida. Isi paket dapat berbeda.</figcaption>
+            <figcaption>Dokumentasi sajian PT Idha Boga Pangan Mandiri. Isi paket dapat berbeda.</figcaption>
         </figure>
     </section>
 
     <section id="tentang" class="profile-section about" aria-labelledby="about-title">
         <div>
             <p class="eyebrow">TENTANG KAMI</p>
-            <h2 id="about-title">Kenali Kantin Bu Ida</h2>
+            <h2 id="about-title">Kenali PT Idha Boga Pangan Mandiri</h2>
         </div>
         <div>
-            <p>PT Idha Boga Pangan Mandiri, dikenal sebagai Kantin Bu Ida, menyediakan katering harian bagi pekerja proyek. Mandor mengoordinasikan jumlah porsi untuk tim di lokasinya.</p>
+            <p>PT Idha Boga Pangan Mandiri menyediakan katering harian bagi pekerja proyek. Mandor mengoordinasikan jumlah porsi untuk tim di lokasinya.</p>
             <dl class="facts">
                 <div><dt>Lokasi usaha</dt><dd>Sungai Baung, Air Sugihan<br>Ogan Komering Ilir, Sumatera Selatan</dd></div>
                 <div><dt>Sesi katering</dt><dd>Siang dan Sore</dd></div>
@@ -66,11 +66,11 @@
         <h2 id="location-title">Lokasi operasional</h2>
         <div class="location-photos">
             <figure>
-                <img src="{{ asset('catering/company-front.webp') }}" alt="Bagian depan kantin dengan teras, meja, dan etalase" width="960" height="540" loading="lazy" decoding="async">
-                <figcaption>Tampak depan Kantin Bu Ida</figcaption>
+                <img src="{{ asset('catering/company-front.webp') }}" alt="Bagian depan lokasi operasional katering dengan teras, meja, dan etalase" width="960" height="540" loading="lazy" decoding="async">
+                <figcaption>Tampak depan PT Idha Boga Pangan Mandiri</figcaption>
             </figure>
             <figure>
-                <img src="{{ asset('catering/company-kitchen.webp') }}" alt="Kompor dan peralatan masak di dapur Kantin Bu Ida" width="960" height="540" loading="lazy" decoding="async">
+                <img src="{{ asset('catering/company-kitchen.webp') }}" alt="Kompor dan peralatan masak di dapur PT Idha Boga Pangan Mandiri" width="960" height="540" loading="lazy" decoding="async">
                 <figcaption>Area dapur katering</figcaption>
             </figure>
         </div>
@@ -108,7 +108,7 @@
     </section>
 </main>
 <footer class="site-footer frame">
-    <span>Kantin Bu Ida · PT Idha Boga Pangan Mandiri</span>
+    <span>PT Idha Boga Pangan Mandiri</span>
     @guest('web')
         <a href="{{ route('login') }}">Masuk ke aplikasi</a>
     @else

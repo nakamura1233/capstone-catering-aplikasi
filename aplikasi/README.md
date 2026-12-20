@@ -10,7 +10,7 @@ Fondasi Laravel 13 untuk sistem pengendalian pesanan, serah terima, dan piutang 
 
 ## Uji aplikasi lokal lewat Nginx + MySQL
 
-Buka **http://127.0.0.1:8088/** untuk profil publik Kantin Bu Ida, atau **http://127.0.0.1:8088/masuk** untuk langsung masuk. Profil publik menjelaskan layanan dan cara mendaftar tanpa membaca katalog atau data pesanan. Compose menerbitkan hanya port Nginx di loopback; PHP dan MySQL tidak punya port host. Stack menggunakan volume MySQL pengembangan yang sama, bukan basis data demo sementara. Nginx hanya mem-proxy ke Laravel dan tidak memasang direktori sumber. Konfigurasi ini untuk laptop pengembangan, **bukan untuk produksi**.
+Buka **http://127.0.0.1:8088/** untuk profil publik PT Idha Boga Pangan Mandiri, atau **http://127.0.0.1:8088/masuk** untuk langsung masuk. Profil publik menjelaskan layanan dan cara mendaftar tanpa membaca katalog atau data pesanan. Compose menerbitkan hanya port Nginx di loopback; PHP dan MySQL tidak punya port host. Stack menggunakan volume MySQL pengembangan yang sama, bukan basis data demo sementara. Nginx hanya mem-proxy ke Laravel dan tidak memasang direktori sumber. Konfigurasi ini untuk laptop pengembangan, **bukan untuk produksi**.
 
 Dari `aplikasi/`, dengan `vendor/`, `.env` berisi `APP_KEY`, dan `.env.mysql` lokal sudah tersedia:
 
