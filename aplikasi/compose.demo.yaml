@@ -1,0 +1,13 @@
+# Hanya dipakai oleh scripts/demo-pengantaran.sh dengan nama project unik.
+services:
+  php-test:
+    networks: [testing, demo-browser]
+    volumes:
+      - type: bind
+        source: ${DEMO_PHOTO_DIR:?Siapkan direktori foto sintetis melalui script demo}
+        target: /app/storage/app/private
+        bind:
+          create_host_path: false
+
+networks:
+  demo-browser: {}

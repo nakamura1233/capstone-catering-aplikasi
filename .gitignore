@@ -1,0 +1,16 @@
+# Cache & temporary files
+*.tmp
+*.bak
+~$*
+.~lock.*
+# Kredensial lokal; hanya templat tanpa nilai rahasia boleh dibagikan.
+.env
+.env.*
+.env-*
+.envrc
+!.env.example
+.DS_Store
+Thumbs.db
+node_modules/
+.venv/
+__pycache__/

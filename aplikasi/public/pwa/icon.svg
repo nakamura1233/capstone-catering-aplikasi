@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Ikon mangkuk Kantin Bu Ida</title>
+  <path fill="#fff9ec" d="M0 0h512v512H0z"/>
+  <circle cx="256" cy="256" r="178" fill="#f8d66d"/>
+  <g fill="none" stroke="#4b3607" stroke-linecap="round" stroke-width="13">
+    <path d="M211 226c-16-18-11-31 0-43 9-10 14-21 6-34m45 77c-16-18-11-31 0-43 9-10 14-21 6-34m45 77c-16-18-11-31 0-43 9-10 14-21 6-34"/>
+    <path d="M171 255h170c-4 55-36 86-85 86s-81-31-85-86Z" fill="#fff9ec" stroke-linejoin="round"/>
+    <path d="M218 363h76"/>
+  </g>
+</svg>
